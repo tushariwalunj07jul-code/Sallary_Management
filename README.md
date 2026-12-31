@@ -4,9 +4,6 @@ This project is a wed based application used to manage employee details,calculat
 ## Team Member
 Tushari 
 Rutuja
-Ashwini
-Jay
-Siddhi
 ## Tool Used
 GitHub
 Agile Board
